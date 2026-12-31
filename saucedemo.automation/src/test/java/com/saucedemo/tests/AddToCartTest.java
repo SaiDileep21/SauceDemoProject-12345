@@ -33,6 +33,8 @@ public class AddToCartTest extends BaseClass{
 
 		// Print actual product name
 		System.out.println("Actual product in cart: " + actualProduct);
+
+		//the code is updated 
 	}
 	
 
